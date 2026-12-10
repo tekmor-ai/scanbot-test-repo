@@ -1,0 +1,25 @@
+{
+  "name": "@acme/api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/server.js",
+  "scripts": { "build": "tsc", "start": "node dist/server.js" },
+  "dependencies": {
+    "@acme/shared": "1.0.0",
+    "axios": "0.21.1",
+    "cors": "2.8.5",
+    "ejs": "3.1.6",
+    "express": "4.17.1",
+    "js-yaml": "3.13.0",
+    "jsonwebtoken": "8.5.1",
+    "lodash": "4.17.20",
+    "mongoose": "5.13.14",
+    "node-serialize": "0.0.4",
+    "pg": "8.7.1",
+    "vm2": "3.9.17",
+    "xml2js": "0.4.23"
+  },
+  "devDependencies": {
+    "typescript": "4.5.4"
+  }
+}

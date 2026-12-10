@@ -1,0 +1,9 @@
+{
+  "name": "acme-platform",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspace @acme/api"
+  }
+}

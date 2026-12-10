@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "acme-ml"
+version = "0.4.0"
+description = "Fraud scoring service"
+authors = ["Acme ML <ml@acme.example>"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+fastapi = "0.65.1"
+starlette = "0.14.2"
+pydantic = "1.8.1"
+numpy = "1.19.5"
+tensorflow = "2.4.0"
+pyjwt = "1.7.1"
+paramiko = "2.4.1"
+cryptography = "3.2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "6.2.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

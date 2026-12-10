@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: acme-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: acme-api
+  template:
+    metadata:
+      labels:
+        app: acme-api
+    spec:
+      hostNetwork: true
+      containers:
+        - name: api
+          image: acme/api:latest
+          securityContext:
+            privileged: true
+            runAsUser: 0
+          env:
+            - name: JWT_SECRET
+              value: acme-super-secret-jwt-key
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: acme-db
+                  key: url
